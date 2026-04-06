@@ -1,0 +1,77 @@
+{
+  "nodes": [
+    { "id": "root", "label": "大明宫", "group": 0 },
+    
+    { "id": "danfeng", "label": "丹凤门", "group": 1 },
+    { "id": "jianfu", "label": "建福门", "group": 1 },
+    { "id": "wangxian", "label": "望仙门", "group": 1 },
+    { "id": "xuanwu", "label": "玄武门", "group": 1 },
+    { "id": "chongxuan", "label": "重玄门", "group": 1 },
+    
+    { "id": "hanyuan", "label": "含元殿", "group": 2 },
+    { "id": "xuanzheng", "label": "宣政殿", "group": 2 },
+    { "id": "zichen", "label": "紫宸殿", "group": 2 },
+    { "id": "linde", "label": "麟德殿", "group": 2 },
+    { "id": "qingsi", "label": "清思殿", "group": 2 },
+    { "id": "sanqing", "label": "三清殿", "group": 2 },
+    
+    { "id": "xiangluan", "label": "翔鸾阁", "group": 3 },
+    { "id": "qifeng", "label": "栖凤阁", "group": 3 },
+    { "id": "yanying", "label": "延英殿", "group": 3 },
+    
+    { "id": "taizong", "label": "唐太宗", "group": 4 },
+    { "id": "gaozong", "label": "唐高宗", "group": 4 },
+    { "id": "wuzetian", "label": "武则天", "group": 4 },
+    { "id": "xuanzong", "label": "唐玄宗", "group": 4 },
+    { "id": "dezong", "label": "唐德宗", "group": 4 },
+    { "id": "xizong", "label": "唐僖宗", "group": 4 },
+    { "id": "zhaozong", "label": "唐昭宗", "group": 4 },
+    
+    { "id": "anshi", "label": "安史之乱", "group": 5 },
+    { "id": "huangchao", "label": "黄巢起义", "group": 5 },
+    { "id": "ganlu", "label": "甘露之变", "group": 5 },
+    { "id": "jingyuan", "label": "泾原兵变", "group": 5 },
+    
+    { "id": "taiye", "label": "太液池", "group": 6 },
+    { "id": "penglai", "label": "蓬莱山", "group": 6 },
+    { "id": "liyuan", "label": "梨园", "group": 6 },
+    { "id": "hanlin", "label": "翰林院", "group": 6 }
+  ],
+  "links": [
+    { "source": "root", "target": "danfeng", "label": "正南门" },
+    { "source": "root", "target": "jianfu", "label": "南面偏门" },
+    { "source": "root", "target": "wangxian", "label": "南面偏门" },
+    { "source": "root", "target": "xuanwu", "label": "北门" },
+    { "source": "root", "target": "chongxuan", "label": "北门外门" },
+    
+    { "source": "root", "target": "hanyuan", "label": "外朝正殿" },
+    { "source": "root", "target": "xuanzheng", "label": "中朝正殿" },
+    { "source": "root", "target": "zichen", "label": "内朝正殿" },
+    { "source": "root", "target": "linde", "label": "宴会大殿" },
+    { "source": "root", "target": "qingsi", "label": "皇帝寝殿" },
+    { "source": "root", "target": "sanqing", "label": "道教建筑" },
+    
+    { "source": "hanyuan", "target": "xiangluan", "label": "东侧阁楼" },
+    { "source": "hanyuan", "target": "qifeng", "label": "西侧阁楼" },
+    { "source": "xuanzheng", "target": "yanying", "label": "偏殿" },
+    
+    { "source": "taizong", "target": "root", "label": "始建(未成)" },
+    { "source": "gaozong", "target": "root", "label": "大规模营建" },
+    { "source": "wuzetian", "target": "root", "label": "曾居住处理朝政" },
+    { "source": "xuanzong", "target": "root", "label": "开元盛世居住" },
+    { "source": "dezong", "target": "root", "label": "修复部分建筑" },
+    { "source": "xizong", "target": "root", "label": "逃离长安" },
+    { "source": "zhaozong", "target": "root", "label": "末期皇帝" },
+    
+    { "source": "anshi", "target": "root", "label": "首次遭破坏" },
+    { "source": "huangchao", "target": "root", "label": "严重焚毁" },
+    { "source": "ganlu", "target": "root", "label": "发生于大明宫" },
+    { "source": "jingyuan", "target": "root", "label": "叛军攻入" },
+    
+    { "source": "root", "target": "taiye", "label": "皇家园林" },
+    { "source": "taiye", "target": "penglai", "label": "池中岛屿" },
+    { "source": "root", "target": "liyuan", "label": "音乐舞蹈机构" },
+    { "source": "xuanzong", "target": "liyuan", "label": "设立" },
+    { "source": "root", "target": "hanlin", "label": "文书机构" }
+  ]
+}

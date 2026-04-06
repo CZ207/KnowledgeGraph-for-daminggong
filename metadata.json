@@ -1,0 +1,5 @@
+{
+  "name": "Daming Palace Knowledge Graph",
+  "description": "A complex, interactive knowledge graph generator for Xi'an Daming Palace using Google Search Grounding and Firebase.",
+  "requestFramePermissions": []
+}
